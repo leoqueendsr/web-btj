@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.scannerwork/
+*.local
+.env
+.env.*
+!.env.example
+.netlify/
+
+# Web de 2024: tiene fotos de jugadores e imágenes del juego. No se publica.
+web-anterior/
