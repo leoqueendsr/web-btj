@@ -1,0 +1,78 @@
+.fondo {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 16px;
+  background: repeating-linear-gradient(
+    90deg,
+    #2b2118 0 62px,
+    #1d150e 62px 64px,
+    #33271c 64px 126px,
+    #1d150e 126px 128px
+  );
+}
+
+/* Marco de piedra: relieve con luz arriba a la izquierda, como la interfaz del juego. */
+.panel {
+  width: 100%;
+  max-width: 440px;
+  padding: 12px;
+  border: 3px solid;
+  border-color: #b3ab9b #57524a #45413a #a39b8b;
+  background: #7d776b;
+  box-shadow: 0 6px 0 #120c07;
+}
+
+.logo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid;
+  border-color: #45413a #a39b8b #b3ab9b #57524a;
+}
+
+.pergamino {
+  margin-top: 12px;
+  padding: 20px;
+  border: 3px solid;
+  border-color: #45413a #a39b8b #b3ab9b #57524a;
+  background: #d3bd8b;
+  text-align: center;
+}
+
+.titulo {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.2;
+}
+
+.texto {
+  margin: 12px 0 20px;
+  font-size: 1.05rem;
+  line-height: 1.5;
+}
+
+.boton {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 3px solid;
+  border-color: #a9713d #4a2c12 #3a220d #97632f;
+  background: #6d431d;
+  color: #fbeecb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.boton:hover {
+  background: #7d4f25;
+}
+
+.boton:active {
+  border-color: #3a220d #97632f #a9713d #4a2c12;
+}
+
+.boton:focus-visible {
+  outline: 3px solid #1d150e;
+  outline-offset: 3px;
+}
